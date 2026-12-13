@@ -1,28 +1,28 @@
 class WhatsappMcp < Formula
   desc "Link your own WhatsApp and serve it to AI apps on this computer"
   homepage "https://github.com/habibium/whatsapp-mcp"
-  version "0.1.0"
+  version "0.2.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/habibium/whatsapp-mcp/releases/download/v0.1.0/whatsapp-mcp-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "6a8d5acabdcf13943143fb51fe6a7243d6ee0cb8a1b3c21c05f1b92ae0e47236"
+      url "https://github.com/habibium/whatsapp-mcp/releases/download/v0.2.0/whatsapp-mcp-0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "8ed10ce1c34c7b15d3f4ad57593a188c860274c03583037c4327970f12ee63a3"
     end
     on_intel do
-      url "https://github.com/habibium/whatsapp-mcp/releases/download/v0.1.0/whatsapp-mcp-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "df1047fd3692624379927ea7782503a8affc3b4063f9ae22678090a9dbc5e77c"
+      url "https://github.com/habibium/whatsapp-mcp/releases/download/v0.2.0/whatsapp-mcp-0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "965cc678e453ef03bb6a71078b0a0dc6a374571389ebbc9ded8d7b8508510903"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/habibium/whatsapp-mcp/releases/download/v0.1.0/whatsapp-mcp-0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ac8915a1d8f494cb4c8df63d15115dad04dc8017f2750d6f06ad669503c03770"
+      url "https://github.com/habibium/whatsapp-mcp/releases/download/v0.2.0/whatsapp-mcp-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c10f9260aec568de35601e328a68ffc8754ce5d9391fbcebb6f131317157e611"
     end
     on_intel do
-      url "https://github.com/habibium/whatsapp-mcp/releases/download/v0.1.0/whatsapp-mcp-0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "218b4836f6ed1b5c2bc340527c3f16c651317ef79a78621bc741e36cb24e086f"
+      url "https://github.com/habibium/whatsapp-mcp/releases/download/v0.2.0/whatsapp-mcp-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "82c75f82dcfdaacbee83ef0d022320b687e9806df38ef001c468783ef6f84987"
     end
   end
 
