@@ -1,7 +1,6 @@
 class WhatsappMcp < Formula
   desc "Link your own WhatsApp and serve it to AI apps on this computer"
   homepage "https://github.com/habibium/whatsapp-mcp"
-  version "0.2.0"
   license "AGPL-3.0-only"
 
   on_macos do
